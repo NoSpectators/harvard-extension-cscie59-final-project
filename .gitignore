@@ -1,0 +1,21 @@
+# local secrets
+auth-files/
+!auth-files/example.env
+export-all.local.sh
+*.env
+*.key
+*.pem
+
+
+# Python / virtual environments
+venv/
+__pycache__/
+*.pyc
+
+# IDE (Pycharm)
+.idea/
+
+# OS files 
+.DS_Store
+Thumbs.db
+

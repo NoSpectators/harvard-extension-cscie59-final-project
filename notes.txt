@@ -1,0 +1,19 @@
+John Erickson
+CSCI-E59
+Spring 2023
+Final Project
+
+
+
+PURPOSE: Provide intelligence agency with relevant information about the Russia/Ukraine War using
+social media and news data.
+1. Obtain API keys and get the data.
+2. Score each tweet and news article using a built-in mongodb text search feature and $meta operator.
+3. Label each tweet and news article with either a 'low', 'medium_low', 'medium', 'medium_high', and 'high' and call it
+'intelligence_rating'
+4. Create a date field that is the same format in both collections
+5. Join the two results by 'date' and/or 'intelligence_rating'
+
+- If the algorithm is approved, parts/all of this project will likely be used as
+a starting point for the backend portion of a classified Web
+Application on a government system.
